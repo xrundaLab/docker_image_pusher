@@ -63,4 +63,5 @@
 #caddy:2-alpine
 #node:24-trixie-slim
 #05jchambers/legendary-minecraft-geyser-floodgate:latest
-golang:1.27.5-bookworm
+#golang:1.27.5-bookworm
+bellsoft/liberica-openjdk-rocky:17.0.16-cds
